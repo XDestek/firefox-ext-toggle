@@ -1,0 +1,10 @@
+{
+  "policies": {
+    "ExtensionSettings": {
+      "quick-ext-toggle@gustavogr.local": {
+        "installation_mode": "force_installed",
+        "install_url": "file:///home/SEU_USUARIO/Downloads/firefox-ext-toggle/quick-ext-toggle@gustavogr.local.xpi"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extensões</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <span class="title">Extensões</span>
+    <input id="search" type="search" placeholder="Filtrar..." autocomplete="off" />
+  </header>
+
+  <section class="toolbar">
+    <div id="groups-bar" class="groups-bar"></div>
+    <div class="toolbar-actions">
+      <button id="new-group-btn" class="chip chip-add" type="button">+ Grupo</button>
+      <button id="disable-all-btn" class="chip chip-danger" type="button" title="Desliga todas as extensões não fixadas">Desligar todas</button>
+    </div>
+  </section>
+
+  <section id="group-editor" class="group-editor hidden">
+    <div class="editor-header">
+      <input id="group-name-input" type="text" placeholder="Nome do grupo (ex: Roll20)" maxlength="24" autocomplete="off" />
+    </div>
+    <div id="group-ext-picker" class="group-ext-picker"></div>
+    <div class="editor-actions">
+      <button id="cancel-group-btn" class="btn-secondary" type="button">Cancelar</button>
+      <button id="save-group-btn" class="btn-primary" type="button">Salvar grupo</button>
+    </div>
+  </section>
+
+  <main id="list" class="list"></main>
+
+  <footer class="footer">
+    <button id="open-addons" class="footer-btn" type="button">Gerenciar extensões</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
