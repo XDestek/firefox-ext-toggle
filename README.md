@@ -113,6 +113,7 @@ Para testar alterações visuais rapidamente sem precisar assinar a cada mudanç
 - **Pasta acessível pelo sandbox (Flatpak):** `~/Downloads/firefox-ext-toggle/`
 - **Política no Firefox Flatpak:** `/var/lib/flatpak/app/org.mozilla.firefox/current/active/files/lib/firefox/distribution/policies.json`
 - **Regra de fluxo:** sempre copiar e testar localmente em `~/Downloads/firefox-ext-toggle/` (`about:debugging`) **antes** de empacotar e enviar nova versão ao portal da Mozilla, e manter o repositório GitHub sincronizado.
+- **Segurança e Addon ID:** **não alterar** o Addon ID `quick-ext-toggle@gustavogr.local` no `manifest.json` ou `policies.json` (ele identifica a extensão assinada na Mozilla e mudá-lo exigiria um novo add-on); ao mesmo tempo, nunca commitar caminhos pessoais (`/home/<usuario>/...`), URLs privadas de revisão/submissão da Mozilla, tokens ou chaves no repositório público.
 
 ### Fluxograma de desenvolvimento, teste e deploy
 

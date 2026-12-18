@@ -8,7 +8,10 @@
 </head>
 <body>
   <header class="header">
-    <span class="title">Extensões</span>
+    <div class="header-title-group">
+      <h1 class="title">Extensões</h1>
+      <span id="ext-count" class="ext-count" aria-live="polite"></span>
+    </div>
     <input id="search" type="search" placeholder="Filtrar..." autocomplete="off" />
   </header>
 
@@ -16,7 +19,10 @@
     <div id="groups-bar" class="groups-bar"></div>
     <div class="toolbar-actions">
       <button id="new-group-btn" class="chip chip-add" type="button">+ Grupo</button>
-      <button id="disable-all-btn" class="chip chip-danger" type="button" title="Desliga todas as extensões não fixadas">Desligar todas</button>
+      <div class="toolbar-actions-right">
+        <button id="restore-btn" class="chip chip-restore hidden" type="button" title="Religa as extensões desligadas pelo último 'Desligar todas'">Restaurar</button>
+        <button id="disable-all-btn" class="chip chip-danger" type="button" title="Desliga todas as extensões não fixadas">Desligar todas</button>
+      </div>
     </div>
   </section>
 
@@ -34,7 +40,7 @@
   <main id="list" class="list"></main>
 
   <footer class="footer">
-    <button id="open-addons" class="footer-btn" type="button">Gerenciar extensões</button>
+    <span class="footer-hint">Gerenciador nativo: <kbd>Ctrl+Shift+A</kbd></span>
   </footer>
 
   <script src="popup.js"></script>
